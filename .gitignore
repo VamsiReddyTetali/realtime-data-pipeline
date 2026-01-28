@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment Variables
+.env
+
+# Data Lake
+data/lake/
+data/checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
